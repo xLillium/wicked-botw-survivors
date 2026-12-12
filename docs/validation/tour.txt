@@ -1,0 +1,31 @@
+WILDSONG   1280 x 720
+DX12 on NVIDIA GeForce RTX 2080 Ti
+Wicked ready
+Woodland 350 clusters, 1019340 vertices
+Meadow 246946 tufts, 1481676 blades, 584 cells
+Session ready
+First frame 1280 x 720
+Tour frame 144 tick 140 01-first-steps.png
+Tour frame 321 tick 317 04-shrine.png
+Tour frame 413 tick 409 05-purified.png
+Tour frame 426 tick 418 02-first-blessing.png
+Tour frame 1385 tick 1365 03-early-meadow.png
+Tour frame 4574 tick 4410 06-dusk.png
+Tour frame 6596 tick 6329 07-first-stalker.png
+Tour frame 6669 tick 6402 08-laser-lock.png
+Tour frame 11835 tick 11211 10-relic-surge.png
+Tour frame 13384 tick 12628 11-second-stalker.png
+Tour frame 14878 tick 13971 09-awakened-relic.png
+Tour frame 15862 tick 14860 12-eclipse.png
+Tour frame 17398 tick 16228 13-ancient-warden.png
+Tour frame 17641 tick 16450 14-enraged.png
+Tour frame 18288 tick 17007 15-victory.png
+Tour frame 18367 tick 17072 16-endless.png
+Tour frame 19949 tick 18435 17-wilds.png
+Tour frame 21501 tick 19736 18-return-of-the-warden.png
+Tour frame 24236 tick 22018 19-all-discoveries.png
+Tour finished. Drafts 67, shrines 3, evolutions 6, Stalkers 2, Wardens 3, initial clear frame 18288
+Tour profile. Journeys 1, victories 1, discoveries 24, rupees 382
+Projection within safe area. Hero 27305 / 27305 frames. Boss at <12m 2998 / 3018 frames
+Session 27373 active frames, phase 1 at tick 24689, 10 foes, 2986 kills, level 62
+Clean shutdown

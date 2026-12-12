@@ -1,0 +1,65 @@
+meadow
+DX12 on NVIDIA GeForce RTX 2080 Ti
+GPU timestamps 538 frames. Mean total 1.904 ms | sky 0.000 shadows 0.212 land 0.422 meadow 0.407 fx 0.418 post 0.437 UI 0.007
+Benchmark 540 frames @ 1920 x 1080 Q2 after 90 warmup
+Mean 509.24 fps  1.964 ms  median 1.992 ms  P95 2.329 ms  P99 2.371 ms
+Live enemies min 2 mean 6.04 peak 15, peak projectiles 7
+Session 630 active frames, phase 1 at tick 1652, 3 foes, 30 kills, level 7
+Clean shutdown
+
+shrine
+DX12 on NVIDIA GeForce RTX 2080 Ti
+GPU timestamps 538 frames. Mean total 2.057 ms | sky 0.000 shadows 0.272 land 0.471 meadow 0.368 fx 0.485 post 0.452 UI 0.009
+Benchmark 540 frames @ 1920 x 1080 Q2 after 90 warmup
+Mean 464.47 fps  2.153 ms  median 2.077 ms  P95 2.483 ms  P99 3.691 ms
+Live enemies min 5 mean 9.41 peak 23, peak projectiles 16
+Session 630 active frames, phase 1 at tick 7333, 6 foes, 171 kills, level 15
+Clean shutdown
+
+warden
+DX12 on NVIDIA GeForce RTX 2080 Ti
+GPU timestamps 538 frames. Mean total 2.108 ms | sky 0.000 shadows 0.256 land 0.561 meadow 0.372 fx 0.478 post 0.432 UI 0.009
+Benchmark 540 frames @ 1920 x 1080 Q2 after 90 warmup
+Mean 457.50 fps  2.186 ms  median 2.166 ms  P95 2.470 ms  P99 3.389 ms
+Live enemies min 9 mean 20.76 peak 36, peak projectiles 67
+Session 630 active frames, phase 1 at tick 17025, 18 foes, 695 kills, level 26
+Clean shutdown
+
+studio
+DX12 on NVIDIA GeForce RTX 2080 Ti
+GPU timestamps 538 frames. Mean total 2.319 ms | sky 0.607 shadows 0.143 land 0.786 meadow 0.253 fx 0.035 post 0.483 UI 0.013
+Benchmark 540 frames @ 1920 x 1080 Q2 after 90 warmup
+Mean 418.90 fps  2.387 ms  median 2.314 ms  P95 2.767 ms  P99 3.091 ms
+Live enemies min 0 mean 0.00 peak 0, peak projectiles 0
+Session 0 active frames, phase 0 at tick 0, 0 foes, 0 kills, level 1
+Clean shutdown
+
+crowd-full
+DX12 on NVIDIA GeForce RTX 2080 Ti
+GPU timestamps 1798 frames. Mean total 2.580 ms | sky 0.000 shadows 0.296 land 0.654 meadow 0.362 fx 0.833 post 0.428 UI 0.007
+Benchmark 1800 frames @ 1920 x 1080 Q2 after 90 warmup
+Mean 357.63 fps  2.796 ms  median 2.654 ms  P95 3.893 ms  P99 5.259 ms
+Live enemies min 103 mean 129.37 peak 130, peak projectiles 61
+Session 1890 active frames, phase 1 at tick 12585, 130 foes, 1593 kills, level 31
+Clean shutdown
+
+crowd-1440
+DX12 on NVIDIA GeForce RTX 2080 Ti
+GPU timestamps 898 frames. Mean total 3.595 ms | sky 0.000 shadows 0.311 land 0.897 meadow 0.503 fx 1.120 post 0.751 UI 0.014
+Benchmark 900 frames @ 2560 x 1440 Q2 after 90 warmup
+Mean 270.87 fps  3.692 ms  median 3.682 ms  P95 4.140 ms  P99 4.294 ms
+Live enemies min 103 mean 129.37 peak 130, peak projectiles 59
+Session 990 active frames, phase 1 at tick 11843, 130 foes, 1020 kills, level 31
+Clean shutdown
+
+crowd-paced
+DX12 on NVIDIA GeForce RTX 2080 Ti
+XAudio2 stereo stream 48000 Hz, 10 ms buffers (muted device check)
+Real-time pacing at 165 Hz using elapsed frame time
+GPU timestamps 1598 frames. Mean total 2.505 ms | sky 0.000 shadows 0.296 land 0.702 meadow 0.348 fx 0.730 post 0.419 UI 0.009
+Benchmark 1600 frames @ 1920 x 1080 Q2 after 90 warmup
+Mean 164.88 fps  6.065 ms  median 6.001 ms  P95 6.503 ms  P99 6.581 ms
+Live enemies min 116 mean 129.80 peak 130, peak projectiles 60
+Session 1690 active frames, phase 1 at tick 11536, 130 foes, 742 kills, level 31
+XAudio2 completed 525120 frames
+Clean shutdown

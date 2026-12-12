@@ -1,0 +1,36 @@
+WILDSONG   1280 x 720
+DX12 on NVIDIA GeForce RTX 2080 Ti
+Wicked ready
+Woodland 350 clusters, 1019340 vertices
+Meadow 246946 tufts, 1481676 blades, 584 cells
+XAudio2 stereo stream 48000 Hz, 10 ms buffers (muted device check)
+Session ready
+First frame 1280 x 720
+Rehearsal passed 2010 checks across 114 DX12 frames
+Session 14 active frames, phase 0 at tick 0, 0 foes, 0 kills, level 1
+XAudio2 completed 23520 frames
+Clean shutdown
+WILDSONG   508 x 910
+DX12 on NVIDIA GeForce RTX 2080 Ti
+Wicked ready
+Woodland 350 clusters, 1019340 vertices
+Meadow 246946 tufts, 1481676 blades, 584 cells
+XAudio2 stereo stream 48000 Hz, 10 ms buffers (muted device check)
+Session ready
+First frame 508 x 910
+Rehearsal passed 1868 checks across 114 DX12 frames
+Session 14 active frames, phase 0 at tick 0, 0 foes, 0 kills, level 1
+XAudio2 completed 14400 frames
+Clean shutdown
+WILDSONG   2560 x 1080
+DX12 on NVIDIA GeForce RTX 2080 Ti
+Wicked ready
+Woodland 350 clusters, 1019340 vertices
+Meadow 246946 tufts, 1481676 blades, 584 cells
+XAudio2 stereo stream 48000 Hz, 10 ms buffers (muted device check)
+Session ready
+First frame 2560 x 1080
+Rehearsal passed 2010 checks across 114 DX12 frames
+Session 14 active frames, phase 0 at tick 0, 0 foes, 0 kills, level 1
+XAudio2 completed 51360 frames
+Clean shutdown

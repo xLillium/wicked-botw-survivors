@@ -1,0 +1,9 @@
+{
+  "name": "wildsong-offline-art",
+  "private": true,
+  "description": "Optional converter for the supplied WILDSONG procedural art",
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1"
+  }
+}

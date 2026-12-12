@@ -1,0 +1,39 @@
+1/6 Testing: Simulation
+seed 12  283.45 sec  hp 15  kills 773  level 24  bosses 3
+55 cases, 1824 assertions, 0 failures
+Test Passed.
+2/6 Testing: Audio
+Song 1   RMS 0.0699   peak 0.3343   voices 14
+Song 2   RMS 0.0843   peak 0.3675   voices 13
+Song 3   RMS 0.1249   peak 0.6061   voices 11
+Song 4   RMS 0.1276   peak 0.6340   voices 13
+Song 5   RMS 0.0737   peak 0.3419   voices 14
+Song 6   RMS 0.0647   peak 0.3489   voices 11
+Stress   RMS 0.2409   peak 0.8544   voices 74   2705 SFX
+Audio   102 checks, 0 failed
+Test Passed.
+3/6 Testing: Session
+60 Hz session cycle 18288. Tick 17007 level 24 kills 773 drafts 26 rupees 382
+Endless after 466.38s. Wardens 4, kills 4031
+24 Codex entries at frame 24236. Wardens slain 5. HP 200, level 80
+Session   191 checks, 0 failed
+Test Passed.
+4/6 Testing: Parity
+Reference   192 checkpoints, 4112 hits, 0 differences
+Test Passed.
+5/6 Testing: Replay
+Rate  60   27373 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate  30   13700 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate  90   41073 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate 120   54746 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate 144   65720 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate 165   75299 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate 240  109492 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate 359  163807 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Rate   0   23961 frames  24689 ticks  5116 hits  2986 kills  67 drafts  digest 67A5F6F7
+Replay   5500 input windows, 93 trace checkpoints, 9 rates including jitter, 0 failed
+Test Passed.
+6/6 Testing: Animation
+Animation pack   123327 vertices, 25 tracks, 12 seamless loops
+Animation   187 checks, 0 failed
+Test Passed.

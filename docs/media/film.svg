@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="237" height="62" viewBox="0 0 237 62" role="img" aria-labelledby="title">
+  <title id="title">Gameplay film — one minute, 1080p60 MP4</title>
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#15454c"/>
+      <stop offset=".48" stop-color="#0b2e37"/>
+      <stop offset="1" stop-color="#071e28"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 2H225L236 13V49L225 60H12L1 49V13Z" stroke="#b89960" fill="url(#surface)" stroke-width="1.5"/>
+  <path d="M14 5.5H223L232.5 15V47L223 56.5H14L4.5 47V15Z" stroke="#78b6a7" stroke-opacity=".72" fill="none"/>
+  <g transform="translate(36 31)" stroke="#74e6d2">
+    <path d="M0 -21 19 0 0 21 -19 0Z" fill="none" stroke-opacity=".38"/>
+    <circle r="14.8" fill="#0a212c"/>
+    <path d="M0-23 2-20 0-17 -2-20ZM0 23 2 20 0 17 -2 20Z" fill="#f7d489" stroke="none"/>
+    <path d="M-4.3-7 7 0 -4.3 7Z" stroke-linejoin="round" fill="#ffe5ab" stroke="#ffe5ab"/>
+  </g>
+  <g text-anchor="middle" transform="translate(141.5 0)">
+    <text y="28.4" fill="#fff1c0" font-family="Georgia, 'Times New Roman', serif" font-size="18.3" textLength="135" lengthAdjust="spacingAndGlyphs" font-weight="bold">Gameplay film</text>
+    <text y="45" fill="#8de6da" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold" letter-spacing="1.25" font-size="10">60 SECONDS   ·   MP4</text>
+  </g>
+</svg>

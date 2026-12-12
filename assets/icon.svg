@@ -1,4 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0284c7"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">WB</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="stone" cx=".49" cy=".35" r=".7">
+      <stop stop-color="#15535a"/>
+      <stop offset="1" stop-color="#061821"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff5c3"/>
+      <stop offset=".58" stop-color="#f8d281"/>
+      <stop offset="1" stop-color="#a56a39"/>
+    </linearGradient>
+    <g id="wing">
+      <path d="M143 147 200 93 178 140zM174 146 236 103 199 149zM160 163 222 150 178 174z"/>
+      <path d="m177 133 18-11-7 12zM161 159l27-7-13 9z" fill="#ffffdd"/>
+    </g>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="58" fill="url(#stone)" stroke="url(#gold)" stroke-width="5"/>
+  <g stroke="url(#gold)" fill="none">
+    <circle cx="128" cy="127" r="77" stroke-dasharray="86 35" stroke-width="5" transform="rotate(13 128 127)"/>
+    <circle cx="128" cy="127" r="87" stroke-dasharray="35 33.33" stroke-width="2.5" transform="rotate(-12 128 127)"/>
+    <path d="M128 25 163 119 128 205 93 119Z" stroke-width="6" fill="#0a2931"/>
+  </g>
+  <g fill="url(#gold)">
+    <use href="#wing"/>
+    <use href="#wing" transform="translate(256 0) scale(-1 1)"/>
+    <path d="M128 211 135 221 128 235 121 221ZM128 58 153 119 128 179 103 119Z"/>
+    <path d="M119 41 128 16 137 41z"/>
+  </g>
+  <path d="M128 73 146 119 128 165 110 119Z" fill="#30dfce"/>
+  <path d="M128 73 128 122 110 119Z" fill="#edfff3"/>
+  <path d="M128 165 128 122 146 119Z" fill="#028693"/>
+  <path d="M127 86 137 119 127 141 120 119Z" fill="#abfff2"/>
 </svg>

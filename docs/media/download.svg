@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="289" height="62" viewBox="0 0 289 62" role="img" aria-labelledby="title">
+  <title id="title">Download for Windows — 64-bit portable ZIP</title>
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#fff5ce"/>
+      <stop offset=".48" stop-color="#f8e3ac"/>
+      <stop offset="1" stop-color="#e7c78b"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 2H277L288 13V49L277 60H12L1 49V13Z" stroke="#b89960" fill="url(#surface)" stroke-width="1.5"/>
+  <path d="M14 5.5H275L284.5 15V47L275 56.5H14L4.5 47V15Z" stroke="#a88757" stroke-opacity=".72" fill="none"/>
+  <g transform="translate(36 31)" stroke="#075049">
+    <path d="M0 -21 19 0 0 21 -19 0Z" fill="none" stroke-opacity=".38"/>
+    <circle r="14.8" fill="#104740"/>
+    <path d="M0-23 2-20 0-17 -2-20ZM0 23 2 20 0 17 -2 20Z" fill="#0c5048" stroke="none"/>
+    <path d="M0-8V3M-5-1 0 4 5-1M-6 8H6" fill="none" stroke="#fff4cc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+  <g text-anchor="middle" transform="translate(167.5 0)">
+    <text y="28.4" fill="#062731" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" textLength="194" lengthAdjust="spacingAndGlyphs" font-weight="bold">Download for Windows</text>
+    <text y="45" fill="#374d49" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold" letter-spacing="1.25" font-size="10">X64   ·   PORTABLE ZIP</text>
+  </g>
+</svg>
